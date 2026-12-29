@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SANS ISC Internship Portfolio | Adriel Mendoza</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #1d4ed8;
+      --accent-hover: #1e40af;
+      --border: #e2e8f0;
+      --badge-bg: #eff6ff;
+      --badge-text: #1e40af;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem 4rem;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    header {
+      margin-bottom: 2.5rem;
+      padding-bottom: 1.75rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .eyebrow {
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+    }
+
+    h1 {
+      font-size: clamp(1.75rem, 3.5vw, 2.35rem);
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 0.75rem;
+    }
+
+    .lead {
+      font-size: 1.05rem;
+      color: var(--muted);
+      max-width: 720px;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 1rem;
+      margin-top: 1.5rem;
+    }
+
+    .stat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem 1.25rem;
+    }
+
+    .stat-value {
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .stat-label {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .section-title {
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin: 2rem 0 1rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.4rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(15, 23, 42, 0.06);
+      border-color: #cbd5e1;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      padding: 0.25rem 0.6rem;
+      border-radius: 999px;
+      margin-bottom: 0.75rem;
+    }
+
+    .card h3 {
+      font-size: 1.08rem;
+      font-weight: 700;
+      line-height: 1.35;
+      margin-bottom: 0.6rem;
+    }
+
+    .card p {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-bottom: 1.25rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: #ffffff;
+      background-color: var(--accent);
+      text-decoration: none;
+      padding: 0.55rem 0.95rem;
+      border-radius: 8px;
+      transition: background-color 0.15s ease;
+      align-self: flex-start;
+    }
+
+    .btn:hover {
+      background-color: var(--accent-hover);
+    }
+
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="eyebrow">SANS Internet Storm Center · Threat Intelligence Portfolio</div>
+      <h1>Cloud Honeypot Research &amp; Attack Analysis</h1>
+      <p class="lead">
+        A collection of deployment guides, technical walkthroughs, and threat-research reports by
+        <strong>Adriel Mendoza</strong>—translating live Azure DShield honeypot telemetry into
+        actionable defensive controls and executive takeaways.
+      </p>
+
+      <div class="stats">
+        <div class="stat-card">
+          <div class="stat-value">1.75M+</div>
+          <div class="stat-label">SSH &amp; HTTP Attempts Analyzed</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value">168</div>
+          <div class="stat-label">Source Countries Observed</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value">8 Reports</div>
+          <div class="stat-label">Guides &amp; Attack Observations</div>
+        </div>
+      </div>
+    </header>
+
+    <h2 class="section-title">Guides &amp; Technical Walkthroughs</h2>
+    <div class="grid">
+      <article class="card">
+        <div>
+          <span class="badge">Deployment Guide · 01</span>
+          <h3>Deploying &amp; Hardening a DShield Honeypot on Microsoft Azure</h3>
+          <p>
+            Step-by-step guide to provisioning an Ubuntu VM in Azure, configuring NSG and Application
+            Security Group rules, isolating SSH management on port 12222 with ed25519 keys, and
+            standing up a SANS ISC DShield sensor.
+          </p>
+        </div>
+        <a class="btn" href="./reports/01-dshield-azure-deployment-guide.pdf" target="_blank" rel="noopener">
+          Read PDF →
+        </a>
+      </article>
+
+      <article class="card">
+        <div>
+          <span class="badge">Blog Post · 02</span>
+          <h3>Inside the DShield Honeypot: Turning Raw Attack Logs into Better Security</h3>
+          <p>
+            Walkthrough of investigating Cowrie SSH honeypot logs with <code>jq</code> and
+            <code>hassh</code> fingerprinting to uncover a Mirai botnet campaign (<code>bins.sh</code>
+            dropper)—paired with practical defensive controls like MFA and key-based authentication.
+          </p>
+        </div>
+        <a class="btn" href="./reports/02-inside-the-dshield-honeypot-blog.pdf" target="_blank" rel="noopener">
+          Read PDF →
+        </a>
+      </article>
+    </div>
+
+    <h2 class="section-title">Attack Observation Series</h2>
+    <div class="grid">
+      <article class="card">
+        <div>
+          <span class="badge">Attack Observation #2</span>
+          <h3>Dissecting a Password-Spray C2 Campaign</h3>
+          <p>
+            Analyzed a root-account SSH password-spray compromise that staged a command-and-control
+            (<code>bot</code>) payload via a single chained command. Mapped to MITRE ATT&amp;CK with
+            IOCs and SSH hardening recommendations.
+          </p>
+        </div>
+        <a class="btn" href="./reports/ao2-password-spray-c2.pdf" target="_blank" rel="noopener">
+          Read PDF →
+        </a>
+      </article>
+
+      <article class="card">
+        <div>
+          <span class="badge">Attack Observation #3</span>
+          <h3>Tracking Mirai Across 78 IPs with SSH Fingerprinting</h3>
+          <p>
+            Used SSH <code>hassh</code> fingerprinting to pivot from one malicious IP to a 78-IP
+            Mirai botnet campaign (51 root logins, 320 guessed passwords) delivering the
+            <code>bins.sh</code> dropper.
+          </p>
+        </div>
+        <a class="btn" href="./reports/ao3-mirai-78-ips-hassh.pdf" target="_blank" rel="noopener">
+          Read PDF →
+        </a>
+      </article>
+
+      <article class="card">
+        <div>
+          <span class="badge">Attack Observation #4</span>
+          <h3>488 IPs, 236 Logins: Inside a Bashlite &amp; Redtail Takeover</h3>
+          <p>
+            Investigated a distributed brute-force campaign spanning 488 IPs that deployed Bashlite
+            malware, modified <code>.bashrc</code> for persistence, and installed the Redtail Monero
+            coin miner.
+          </p>
+        </div>
+        <a class="btn" href="./reports/ao4-bashlite-redtail-miner.pdf" target="_blank" rel="noopener">
+          Read PDF →
+        </a>
+      </article>
+
+      <article class="card">
+        <div>
+          <span class="badge">Attack Observation #5</span>
+          <h3>1.75 Million Connection Attempts: 14 Weeks of Honeypot Telemetry</h3>
+          <p>
+            Executive wrap-up of 3.5 months of live sensor data—635,860 SSH attempts and 1,121,780
+            HTTP requests across 168 countries—highlighting top credentials, CVEs, and defensive
+            priorities.
+          </p>
+        </div>
+        <a class="btn" href="./reports/ao5-1-75m-telemetry-wrapup.pdf" target="_blank" rel="noopener">
+          Read PDF →
+        </a>
+      </article>
+
+      <article class="card">
+        <div>
+          <span class="badge">Attack Observation #6</span>
+          <h3>The "Outlaw" Playbook: SSH Backdoors &amp; Cloud Crypto-Mining</h3>
+          <p>
+            Documented Outlaw Hacking Group tactics targeting exposed SSH services to inject
+            <code>authorized_keys</code> backdoors, reset user passwords, and deploy a Monero miner
+            (MITRE T1496).
+          </p>
+        </div>
+        <a class="btn" href="./reports/ao6-outlaw-hacking-group.pdf" target="_blank" rel="noopener">
+          Read PDF →
+        </a>
+      </article>
+
+      <article class="card">
+        <div>
+          <span class="badge">Attack Observation #7</span>
+          <h3>Forged Cookies to Proxied Traffic: Stealth SSH-to-IMAP Relaying</h3>
+          <p>
+            Examined automated RouterSploit-style probing and forged web cookies that pivoted into
+            Cowrie SSH to proxy TCP traffic over IMAP—showing how attackers repurpose systems as
+            relays.
+          </p>
+        </div>
+        <a class="btn" href="./reports/ao7-ssh-to-imap-proxying.pdf" target="_blank" rel="noopener">
+          Read PDF →
+        </a>
+      </article>
+    </div>
+
+    <footer>
+      <span>Adriel Mendoza · Information Security</span>
+      <a href="https://www.linkedin.com/in/adriel-mendoza/" target="_blank" rel="noopener">
+        Connect on LinkedIn →
+      </a>
+    </footer>
+  </div>
+</body>
+</html>
